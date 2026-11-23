@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DevUnion logo">
+  <!-- DevUnion mark: a "U" (Union) drawn by two equal arms — one for developers,
+       one for employers — joined by a shared foundation. Equal size, equal weight. -->
+  <defs>
+    <clipPath id="right-half">
+      <rect x="256" y="0" width="256" height="512"/>
+    </clipPath>
+  </defs>
+
+  <!-- Deep navy tile -->
+  <rect width="512" height="512" rx="115" fill="#0A1A2F"/>
+
+  <!-- Full U in off-white -->
+  <path id="u-mark" d="M 156 148 L 156 296 A 100 100 0 0 0 356 296 L 356 148"
+        fill="none" stroke="#E8EEF6" stroke-width="58" stroke-linecap="round"/>
+
+  <!-- Right arm (employer side) in electric blue -->
+  <g clip-path="url(#right-half)">
+    <path d="M 156 148 L 156 296 A 100 100 0 0 0 356 296 L 356 148"
+          fill="none" stroke="#2F81F7" stroke-width="58" stroke-linecap="round"/>
+  </g>
+
+  <!-- Foundation bar: the shared base both sides stand on -->
+  <rect x="148" y="392" width="216" height="20" rx="10" fill="#2F81F7" opacity="0.35"/>
+</svg>

@@ -1,0 +1,10 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/devunionhq/.github/blob/main/SECURITY.md
+    about: >-
+      Report vulnerabilities PRIVATELY. Do not open a public issue.
+      Use GitHub private vulnerability reporting or the contacts in SECURITY.md.
+  - name: Questions and support
+    url: https://github.com/devunionhq/.github/blob/main/SUPPORT.md
+    about: Where to ask questions and get help before filing an issue.

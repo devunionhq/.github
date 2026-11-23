@@ -1,0 +1,53 @@
+name: Bug report
+description: Report something that does not work as documented or intended
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug. Search existing issues first
+        to avoid duplicates. For security vulnerabilities, use SECURITY.md — never report them here.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Clear description of the bug, including expected vs. actual behavior.
+      placeholder: A concise description of what you expected and what actually happened.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Minimal steps, commands, or code to reproduce. A failing test is gold.
+      placeholder: |
+        1. …
+        2. …
+    validations:
+      required: true
+  - type: dropdown
+    id: repository
+    attributes:
+      label: Which repository?
+      options:
+        - platform
+        - documentation
+        - community
+        - design-system
+        - .github (org files)
+        - other / not sure
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, versions (Go, Node, Docker), relevant configuration.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant log output
+      description: Logs, screenshots, or error messages. Redact any sensitive values.
+      render: shell

@@ -1,0 +1,35 @@
+name: Documentation improvement
+description: Report unclear, wrong, or missing documentation
+labels: ["documentation", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Documentation bugs are real bugs. Thank you for catching them.
+        Small fixes (typos, wording) can go straight into a pull request —
+        no issue required.
+  - type: dropdown
+    id: doc-type
+    attributes:
+      label: What kind of problem?
+      options:
+        - Incorrect information
+        - Unclear or ambiguous explanation
+        - Missing documentation
+        - Broken link / formatting
+        - Translation or accessibility issue
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Where is the problem?
+      description: Repository, file path, section, or URL.
+      placeholder: e.g. platform/docs/architecture.md, section "Data conventions"
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-fix
+    attributes:
+      label: Suggested improvement
+      description: What should it say instead? (A draft is enough.)

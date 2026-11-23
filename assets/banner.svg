@@ -1,0 +1,24 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DevUnion — One Home. Two Sides. Equal Rights.">
+  <defs>
+    <clipPath id="right-half-banner">
+      <rect x="440" y="0" width="840" height="640"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1280" height="640" fill="#0A1A2F"/>
+
+  <!-- U mark: two equal arms joined by a shared base -->
+  <path d="M 340 150 L 340 280 A 100 100 0 0 0 540 280 L 540 150"
+        fill="none" stroke="#E8EEF6" stroke-width="64" stroke-linecap="round"/>
+  <g clip-path="url(#right-half-banner)">
+    <path d="M 340 150 L 340 280 A 100 100 0 0 0 540 280 L 540 150"
+          fill="none" stroke="#2F81F7" stroke-width="64" stroke-linecap="round"/>
+  </g>
+  <rect x="330" y="440" width="220" height="22" rx="11" fill="#2F81F7" opacity="0.35"/>
+
+  <!-- Wordmark and tagline -->
+  <text x="640" y="300" fill="#E8EEF6"
+        font-family="DejaVu Sans, sans-serif" font-size="92" font-weight="bold">DevUnion</text>
+  <text x="643" y="366" fill="#8FA8C7"
+        font-family="DejaVu Sans, sans-serif" font-size="34">One Home. Two Sides. Equal Rights.</text>
+</svg>
