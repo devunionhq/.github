@@ -68,13 +68,14 @@ genuinely met. We would rather publish fewer promises than break them.
 
 | Repository | Purpose |
 |---|---|
-| [`platform`](https://github.com/devunionhq/platform) | The product monorepo — Go API, Next.js web, infrastructure |
+| [`platform`](https://github.com/devunionhq/platform) | The product monorepo — Go API, Next.js web, infrastructure *(planned — publication pending founder approval)* |
 | `documentation` | Public technical and user documentation *(planned)* |
 | `community` | Public participation resources and templates *(planned)* |
 | `design-system` | Design tokens and shared UI foundations *(planned)* |
 
-Entries marked *(planned)* do not exist yet. We list the intended structure so the
-direction is verifiable — and we create nothing we cannot maintain.
+Entries marked *(planned)* do not exist yet — including `platform` at this time. We list
+the intended structure so the direction is verifiable — and we create nothing we cannot
+maintain.
 
 ## Contributing
 

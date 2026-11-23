@@ -30,6 +30,9 @@ Depending on the repository:
 
 ## Local setup (platform)
 
+> The `platform` repository is planned but not published yet. The commands below
+> apply once it is available.
+
 ```sh
 git clone https://github.com/devunionhq/platform && cd platform
 cp .env.example .env
